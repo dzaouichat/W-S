@@ -1,21 +1,21 @@
 {
-  "storeName": "متجر WEGOO",
+  "storeName": "Store ZYD",
   "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
   "updatedAt": "2026-12-26",
   "apps": [
     {
-      "id": "wegoo-store",
-      "name": "متجر WEGOO",
+      "id": "store-zyd",
+      "name": "Store ZYD v 1.0.01",
       "packageName": "com.wegoo.storefix",
       "versionName": "1.0.01",
-      "versionCode": 11,
+      "versionCode": 12,
       "category": "أدوات",
-      "description": "متجرك نفسه: تحديثات المتجر تظهر هنا. حمّل النسخة الجديدة واحفظها في الفلاش ثم ثبّتها عبر UsbSideload.",
+      "description": "تحديث المتجر: حمّله واحفظه في الفلاش ثم ثبّته عبر UsbSideload. سيظهر في الفلاش باسم Store_ZYD_v_1.0.01.apk",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1H_lTLbnh06AIwDIIsdmkmy3oRSCnoHKL/view?usp=drivesdk",
+      "apkUrl": "https://drive.google.com/file/d/1Ufj-KTx29FmBkSiHFan_7paCU-IdtLuF/view?usp=drivesdk",
       "sizeLabel": "247 KB",
       "featured": true,
-      "changelog": "تحديث الكتالوج يتجاوز الذاكرة المؤقتة تلقائياً، فتظهر الإضافات والحذف فوراً."
+      "changelog": "اسم جديد Store ZYD وتحديث كتالوج فوري."
     },
     {
       "id": "adhan-quran",
