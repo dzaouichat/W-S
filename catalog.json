@@ -18,6 +18,20 @@
       "changelog": "إرشاد واضح للتثبيت عبر إضافة UsbSideload في قائمة الجهاز."
     },
     {
+      "id": "lazreg-store-wegoo-2027",
+      "name": "LAZREG STORE WEGOO 2027",
+      "packageName": "com.aistudio.lazregstore.wgoxvr",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "category": "أدوات",
+      "description": "متجر LAZREG لجهاز ICON WEGOO.",
+      "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/1O1sz8AUZq4B28cK3MLEO-eLbMHz0He_O/view?usp=drivesdk",
+      "sizeLabel": "23.9 MB",
+      "featured": false,
+      "changelog": ""
+    },
+    {
       "id": "adhan-quran",
       "name": "الأذان والقرآن",
       "packageName": "com.rami.adhan",
