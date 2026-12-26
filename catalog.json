@@ -1,0 +1,21 @@
+{
+  "apps": [
+    {
+      "apkUrl": "https://f-droid.org/F-Droid.apk",
+      "category": "أدوات",
+      "changelog": "",
+      "description": "مثال جاهز: انسخ هذا القسم لكل تطبيق، وغيّر الاسم والرابط وباقي المعلومات.",
+      "featured": true,
+      "iconUrl": "",
+      "id": "fdroid",
+      "name": "F-Droid",
+      "packageName": "org.fdroid.fdroid",
+      "sizeLabel": "",
+      "versionCode": 1,
+      "versionName": "1.0"
+    }
+  ],
+  "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
+  "storeName": "متجر WEGOO",
+  "updatedAt": "2026-12-26"
+}
