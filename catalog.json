@@ -1,21 +1,35 @@
 {
+  "storeName": "متجر WEGOO",
+  "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
+  "updatedAt": "2026-12-26",
   "apps": [
     {
-      "apkUrl": "https://f-droid.org/F-Droid.apk",
-      "category": "أدوات",
-      "changelog": "",
-      "description": "مثال جاهز: انسخ هذا القسم لكل تطبيق، وغيّر الاسم والرابط وباقي المعلومات.",
-      "featured": true,
+      "id": "adhan-quran",
+      "name": "الأذان والقرآن",
+      "packageName": "com.rami.adhan",
+      "versionName": "2.2.0",
+      "versionCode": 8,
+      "category": "إسلامي",
+      "description": "مواقيت الصلاة والأذان والقرآن الكريم مع التلاوة والتظليل والأذكار والإذاعات.",
       "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/12ACnxcw2yDFjMRZg6zwvS1QPfUl-_FHv/view?usp=drivesdk",
+      "sizeLabel": "4.2 MB",
+      "featured": true,
+      "changelog": ""
+    },
+    {
       "id": "fdroid",
       "name": "F-Droid",
       "packageName": "org.fdroid.fdroid",
-      "sizeLabel": "",
+      "versionName": "1.0",
       "versionCode": 1,
-      "versionName": "1.0"
+      "category": "أدوات",
+      "description": "متجر تطبيقات مفتوحة المصدر.",
+      "iconUrl": "",
+      "apkUrl": "https://f-droid.org/F-Droid.apk",
+      "sizeLabel": "",
+      "featured": false,
+      "changelog": ""
     }
-  ],
-  "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
-  "storeName": "متجر WEGOO",
-  "updatedAt": "2026-12-26"
+  ]
 }
