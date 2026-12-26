@@ -7,15 +7,15 @@
       "id": "wegoo-store",
       "name": "متجر WEGOO",
       "packageName": "com.wegoo.storefix",
-      "versionName": "1.4.2",
-      "versionCode": 7,
+      "versionName": "1.4.3",
+      "versionCode": 8,
       "category": "أدوات",
       "description": "متجرك نفسه: تحديثات المتجر تظهر هنا. حمّل النسخة الجديدة واحفظها في الفلاش ثم ثبّتها عبر UsbSideload.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1v_Zz5DUWfJZs1AF5yhPFZL1aQQQcwd2s/view?usp=drivesdk",
-      "sizeLabel": "246 KB",
+      "apkUrl": "https://drive.google.com/file/d/1phTCTlbElmqNriSLm27VsxeXUI4YHt2O/view?usp=drivesdk",
+      "sizeLabel": "247 KB",
       "featured": true,
-      "changelog": "كتالوج W-S مدمج افتراضياً وزر تثبيت عبر UsbSideload."
+      "changelog": "إرشاد واضح للتثبيت عبر إضافة UsbSideload في قائمة الجهاز."
     },
     {
       "id": "adhan-quran",
