@@ -7,15 +7,29 @@
       "id": "wegoo-store",
       "name": "متجر WEGOO",
       "packageName": "com.wegoo.storefix",
-      "versionName": "1.4.3",
-      "versionCode": 8,
+      "versionName": "1.4.4",
+      "versionCode": 9,
       "category": "أدوات",
       "description": "متجرك نفسه: تحديثات المتجر تظهر هنا. حمّل النسخة الجديدة واحفظها في الفلاش ثم ثبّتها عبر UsbSideload.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1phTCTlbElmqNriSLm27VsxeXUI4YHt2O/view?usp=drivesdk",
+      "apkUrl": "https://drive.google.com/file/d/1QBqNhiM0EO0wfj0c0MLxPMlqntWhKezg/view?usp=drivesdk",
       "sizeLabel": "247 KB",
       "featured": true,
-      "changelog": "إرشاد واضح للتثبيت عبر إضافة UsbSideload في قائمة الجهاز."
+      "changelog": "دعم تحميل ملفات البلوجن .ngz وحفظها في الفلاش."
+    },
+    {
+      "id": "zydtest.ngz",
+      "name": "ZYDTest.ngz",
+      "packageName": "",
+      "versionName": "0.1.0",
+      "versionCode": 100,
+      "category": "بلوجن",
+      "description": "بلوجن اختبار: حمّله واحفظه في جذر الفلاش، ثم ثبّته من قائمة Plugins في الجهاز وشغّله.",
+      "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/1IuTl_yU1YSbqs2YaFwUIHC4ZIJ7Xs_A-/view?usp=drivesdk",
+      "sizeLabel": "2 KB",
+      "featured": true,
+      "changelog": ""
     },
     {
       "id": "lazreg-store-wegoo-2027",
