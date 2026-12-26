@@ -18,15 +18,15 @@
       "changelog": "دعم تحميل ملفات البلوجن .ngz وحفظها في الفلاش."
     },
     {
-      "id": "zydtest.ngz",
-      "name": "ZYDTest.ngz",
+      "id": "zydtest3.ngz",
+      "name": "ZYDTest3.ngz",
       "packageName": "",
       "versionName": "0.3.0",
       "versionCode": 300,
       "category": "بلوجن",
-      "description": "بلوجن اختبار الريموت: شغّله واضغط أزرار الريموت، سيظهر رقم كل زر على الشاشة. يخرج وحده بعد دقيقة.",
+      "description": "بلوجن اختبار الريموت رقم 3: شغّله واضغط أزرار الريموت، سيظهر رقم كل زر على الشاشة. يخرج وحده بعد دقيقة.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1FTuc83ZvXxi5IVsMSB5q92Kupj68kcwk/view?usp=drivesdk",
+      "apkUrl": "https://drive.google.com/file/d/1-qRBK8MyG8OB0g_O8QrjBrFd5rCDvTuW/view?usp=drivesdk",
       "sizeLabel": "5 KB",
       "featured": true,
       "changelog": "اختبار قراءة أزرار الريموت."
