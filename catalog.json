@@ -21,15 +21,15 @@
       "id": "zydtest.ngz",
       "name": "ZYDTest.ngz",
       "packageName": "",
-      "versionName": "0.2.0",
-      "versionCode": 200,
+      "versionName": "0.3.0",
+      "versionCode": 300,
       "category": "بلوجن",
-      "description": "بلوجن اختبار: حمّله واحفظه في جذر الفلاش، ثم ثبّته من قائمة Plugins وشغّله. النسخة 0.2 ترسم شاشة زرقاء بمستطيل أبيض 8 ثوانٍ.",
+      "description": "بلوجن اختبار الريموت: شغّله واضغط أزرار الريموت، سيظهر رقم كل زر على الشاشة. يخرج وحده بعد دقيقة.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1JXMyEU2MxLYqR-N1wcNAUdVG3aa4tNYP/view?usp=drivesdk",
-      "sizeLabel": "3 KB",
+      "apkUrl": "https://drive.google.com/file/d/1FTuc83ZvXxi5IVsMSB5q92Kupj68kcwk/view?usp=drivesdk",
+      "sizeLabel": "5 KB",
       "featured": true,
-      "changelog": "اختبار الرسم على الشاشة."
+      "changelog": "اختبار قراءة أزرار الريموت."
     },
     {
       "id": "lazreg-store-wegoo-2027",
