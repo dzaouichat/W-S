@@ -21,15 +21,15 @@
       "id": "zydtest.ngz",
       "name": "ZYDTest.ngz",
       "packageName": "",
-      "versionName": "0.1.0",
-      "versionCode": 100,
+      "versionName": "0.2.0",
+      "versionCode": 200,
       "category": "بلوجن",
-      "description": "بلوجن اختبار: حمّله واحفظه في جذر الفلاش، ثم ثبّته من قائمة Plugins في الجهاز وشغّله.",
+      "description": "بلوجن اختبار: حمّله واحفظه في جذر الفلاش، ثم ثبّته من قائمة Plugins وشغّله. النسخة 0.2 ترسم شاشة زرقاء بمستطيل أبيض 8 ثوانٍ.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1IuTl_yU1YSbqs2YaFwUIHC4ZIJ7Xs_A-/view?usp=drivesdk",
-      "sizeLabel": "2 KB",
+      "apkUrl": "https://drive.google.com/file/d/1JXMyEU2MxLYqR-N1wcNAUdVG3aa4tNYP/view?usp=drivesdk",
+      "sizeLabel": "3 KB",
       "featured": true,
-      "changelog": ""
+      "changelog": "اختبار الرسم على الشاشة."
     },
     {
       "id": "lazreg-store-wegoo-2027",
