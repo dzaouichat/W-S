@@ -4,6 +4,20 @@
   "updatedAt": "2026-12-26",
   "apps": [
     {
+      "id": "wegoo-store",
+      "name": "متجر WEGOO",
+      "packageName": "com.wegoo.storefix",
+      "versionName": "1.4.2",
+      "versionCode": 7,
+      "category": "أدوات",
+      "description": "متجرك نفسه: تحديثات المتجر تظهر هنا. حمّل النسخة الجديدة واحفظها في الفلاش ثم ثبّتها عبر UsbSideload.",
+      "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/1v_Zz5DUWfJZs1AF5yhPFZL1aQQQcwd2s/view?usp=drivesdk",
+      "sizeLabel": "246 KB",
+      "featured": true,
+      "changelog": "كتالوج W-S مدمج افتراضياً وزر تثبيت عبر UsbSideload."
+    },
+    {
       "id": "adhan-quran",
       "name": "الأذان والقرآن",
       "packageName": "com.rami.adhan",
