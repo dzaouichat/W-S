@@ -61,17 +61,17 @@
     },
     {
       "id": "tvtv",
-      "name": "Zyd ott v1.0.1",
+      "name": "Zyd ott v1.0.2",
       "packageName": "com.orcagold.ott",
-      "versionName": "1.0.1",
-      "versionCode": 2,
+      "versionName": "1.0.2",
+      "versionCode": 3,
       "category": "تلفاز",
       "description": "مشغّل IPTV لاشتراكك الخاص: Xtream وMAC/M3U وEPG، مع شريط معلومات القناة عند التبديل.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1EzstkwpwFrCjDP0jpFWVeV6r1QSkOtel/view?usp=drivesdk",
+      "apkUrl": "https://drive.google.com/file/d/1cTjGqkd4Nnl03KOOOgudXm0yQ0v9E-mv/view?usp=drivesdk",
       "sizeLabel": "3.5 MB",
       "featured": true,
-      "changelog": "إصلاح انهيار الإقلاع، أيقونة Z بيضاء على أسود، الاسم Zyd ott."
+      "changelog": "بلا قنوات تجريبية: فارغ حتى تضيف سيرفرك."
     }
   ]
 }
