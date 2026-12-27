@@ -1,7 +1,7 @@
 {
   "storeName": "Store ZYD",
   "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "apps": [
     {
       "id": "store-zyd",
@@ -58,6 +58,20 @@
       "sizeLabel": "4.2 MB",
       "featured": true,
       "changelog": ""
+    },
+    {
+      "id": "tvtv",
+      "name": "Tvtv v1.0",
+      "packageName": "com.orcagold.ott",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "category": "تلفاز",
+      "description": "مشغّل IPTV لاشتراكك الخاص: Xtream وMAC/M3U وEPG، مع شريط معلومات القناة عند التبديل.",
+      "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/17LXdcfoYidZ-WKFPOlt0JiZSbKvvTsQT/view?usp=drivesdk",
+      "sizeLabel": "2.7 MB",
+      "featured": true,
+      "changelog": "شريط معلومات القناة عند التبديل مثل الصورة."
     }
   ]
 }
