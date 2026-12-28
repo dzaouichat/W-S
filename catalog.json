@@ -1,7 +1,7 @@
 {
   "storeName": "Store ZYD",
   "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "apps": [
     {
       "id": "store-zyd",
@@ -72,6 +72,20 @@
       "sizeLabel": "3.7 MB",
       "featured": true,
       "changelog": "أسماء باقات الماك بورتال: جلب القنوات أولاً ثم الأسماء، إعادة محاولة بهاندشيك جديد، وسطر حالة تحت Packages."
+    },
+    {
+      "id": "zydtv",
+      "name": "ZydTv v1.0.07",
+      "packageName": "com.zydtv.dza",
+      "versionName": "1.0.07",
+      "versionCode": 216,
+      "category": "أفلام ومسلسلات",
+      "description": "تطبيق ZydTv. يعمل على أندرويد 7 فأحدث (armeabi-v7a).",
+      "iconUrl": "",
+      "apkUrl": "https://drive.google.com/file/d/1HURwhH1jMBEv7soF8j0sFkP0std2NdP0/view?usp=drivesdk",
+      "sizeLabel": "4.7 MB",
+      "featured": true,
+      "changelog": ""
     }
   ]
 }
