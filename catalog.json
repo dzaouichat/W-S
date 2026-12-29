@@ -1,7 +1,7 @@
 {
   "storeName": "Store ZYD",
   "notice": "تطبيقات مختارة لجهاز ICON WEGOO",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "apps": [
     {
       "id": "store-zyd",
@@ -61,17 +61,17 @@
     },
     {
       "id": "tvtv",
-      "name": "Zyd ott v1.0.6",
+      "name": "Zyd ott v1.0.7",
       "packageName": "com.orcagold.ott",
-      "versionName": "1.0.6",
-      "versionCode": 7,
+      "versionName": "1.0.7",
+      "versionCode": 8,
       "category": "تلفاز",
       "description": "مشغّل IPTV لاشتراكك الخاص: Xtream وMAC/M3U وEPG، مع شريط معلومات القناة عند التبديل.",
       "iconUrl": "",
-      "apkUrl": "https://drive.google.com/file/d/1O3GYVHdOQ3WHGiUC_xofPUANfyll8MRT/view?usp=drivesdk",
-      "sizeLabel": "3.7 MB",
+      "apkUrl": "https://drive.google.com/file/d/1VEd-HsgIykkS9hngeqkdG2AlInAaVve3/view?usp=drivesdk",
+      "sizeLabel": "3.6 MB",
       "featured": true,
-      "changelog": "أسماء باقات الماك بورتال: جلب القنوات أولاً ثم الأسماء، إعادة محاولة بهاندشيك جديد، وسطر حالة تحت Packages."
+      "changelog": "زر لصق بجانب كل خانة + استيراد الرابط من ملف .txt/.m3u على الفلاش USB، لحل مشكلة اللصق على جهاز الاستقبال."
     },
     {
       "id": "zydtv",
