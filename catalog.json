@@ -61,17 +61,17 @@
     },
     {
       "id": "tvtv",
-      "name": "Zyd ott v1.0.01",
+      "name": "Zyd ott v1.0.02",
       "packageName": "com.orcagold.ott",
-      "versionName": "1.0.01",
-      "versionCode": 9,
+      "versionName": "1.0.02",
+      "versionCode": 10,
       "category": "تلفاز",
       "description": "مشغّل IPTV لاشتراكك الخاص: Xtream وMAC/M3U وEPG، مع شريط معلومات القناة عند التبديل.",
       "iconUrl": "",
-      "apkUrl": "https://raw.githubusercontent.com/dzaouichat/W-S/main/zyd-ott-1.0.01.apk",
+      "apkUrl": "https://raw.githubusercontent.com/dzaouichat/W-S/main/zyd-ott-v1.0.02.apk",
       "sizeLabel": "3.7 MB",
       "featured": true,
-      "changelog": "شاشة مشاهدة جديدة، ألوان للتطبيق، ضغطتين للإيقاف وسحب لتغيير القناة، وإصلاحات. إذا كان عندك 1.0.7 فاحذفه أولا ثم ثبّت هذا."
+      "changelog": "وضع نهاري وليلي بزر الشمس والقمر من الإعدادات، وألوان التطبيق مضبوطة في الوضعين، وإصلاحات للتلفاز والهاتف. إذا كان عندك 1.0.7 فاحذفه أولا ثم ثبّت هذا."
     },
     {
       "id": "zydtv",
