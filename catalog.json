@@ -32,20 +32,6 @@
    "changelog": ""
   },
   {
-   "id": "mytvott",
-   "name": "MyTvOtt v1.7",
-   "packageName": "com.mytv.ott",
-   "versionName": "1.7",
-   "versionCode": 8,
-   "category": "تلفاز",
-   "description": "مشغّل MyTvOtt الخاص بك، نسخة 1.7.",
-   "iconUrl": "",
-   "apkUrl": "https://drive.google.com/file/d/1JM3IHA6EzrNv-fZpBBF9LKeMMCzr82-y/view?usp=drivesdk",
-   "sizeLabel": "4.9 MB",
-   "featured": true,
-   "changelog": ""
-  },
-  {
    "id": "adhan-quran",
    "name": "الأذان والقرآن",
    "packageName": "com.rami.adhan",
@@ -89,3 +75,4 @@
   }
  ]
 }
+
