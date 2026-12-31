@@ -18,20 +18,6 @@
    "changelog": "اسم جديد Store ZYD وتحديث كتالوج فوري."
   },
   {
-   "id": "zyd-tv",
-   "name": "ZYD TV v1.0",
-   "packageName": "com.zyd.tv",
-   "versionName": "1.0",
-   "versionCode": 1,
-   "category": "أفلام ومسلسلات",
-   "description": "تطبيق ZYD TV عبر TMDB: أفلام ومسلسلات وتفاصيل وتريلر. يحتاج مفتاح TMDB الخاص بك.",
-   "iconUrl": "",
-   "apkUrl": "https://drive.google.com/file/d/1WNdHIFCPhZ1pAK5fOb9F5SrK2KGohZhs/view?usp=drivesdk",
-   "sizeLabel": "6.8 MB",
-   "featured": true,
-   "changelog": ""
-  },
-  {
    "id": "adhan-quran",
    "name": "الأذان والقرآن",
    "packageName": "com.rami.adhan",
@@ -75,4 +61,5 @@
   }
  ]
 }
+
 
