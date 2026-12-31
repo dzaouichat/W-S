@@ -58,6 +58,20 @@
    "sizeLabel": "4.6 MB",
    "featured": true,
    "changelog": ""
+  },
+  {
+   "id": "lazreg-icon-store",
+   "name": "lazreg APP ICON store 2027 v1.0.0",
+   "packageName": "com.lazregappiconstore2027",
+   "versionName": "1.0.0",
+   "versionCode": 1,
+   "category": "أدوات",
+   "description": "متجر أيقونات وتطبيقات lazreg 2027. ثبّته واسمح بتثبيت التطبيقات من هذا المصدر.",
+   "iconUrl": "",
+   "apkUrl": "https://raw.githubusercontent.com/dzaouichat/W-S/main/lazreg-app-icon-store-2027.apk",
+   "sizeLabel": "2.7 MB",
+   "featured": false,
+   "changelog": "أول إصدار."
   }
  ]
 }
