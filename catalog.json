@@ -33,17 +33,17 @@
   },
   {
    "id": "tvtv",
-   "name": "Zyd ott v1.0.06",
+   "name": "Zyd ott v1.0.09",
    "packageName": "com.orcagold.ott",
-   "versionName": "1.0.06",
-   "versionCode": 14,
+   "versionName": "1.0.09",
+   "versionCode": 17,
    "category": "تلفاز",
    "description": "مشغّل IPTV لاشتراكك الخاص: Xtream وMAC/M3U وEPG، مع شريط معلومات القناة عند التبديل.",
    "iconUrl": "",
-   "apkUrl": "https://raw.githubusercontent.com/dzaouichat/W-S/main/zyd-ott-v1.0.06.apk",
+   "apkUrl": "https://raw.githubusercontent.com/dzaouichat/W-S/main/zyd-ott-v1.0.09.apk",
    "sizeLabel": "3.8 MB",
    "featured": true,
-   "changelog": "جديد: راديو مباشر برابطك الخاص مع تأخير قابل للضبط حتى 60 ثانية ويشتغل في الخلفية، وترجمة عربية تلقائية للأفلام والحلقات بمفتاح SubDL الخاص بك، وتقديم وتأخير باللمس. إذا كان عندك 1.0.7 فاحذفه أولا ثم ثبّت هذا."
+   "changelog": "جديد: إصلاح الشاشة الخضراء في العرض الكامل، وزر OK في الشاشة الكاملة يفتح المجموعات وقائمة القنوات، والمؤشر يبدأ على مجموعة القناة اللي تشتغل، والأسماء الطويلة تتحرك، وزيادة حجم الخط حتى 150%. إذا كان عندك 1.0.7 فاحذفه أولا ثم ثبّت هذا."
   },
   {
    "id": "zydtv",
@@ -61,5 +61,3 @@
   }
  ]
 }
-
-
